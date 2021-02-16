@@ -9,10 +9,10 @@ Por hacer:
 
 # Wiki de Sergio Aladid para la asignatura de LTAW
 ## Índice
-* [Currículum](Currículum)
-* [Descripción técnica](Descripción-técnica)
-* [Enlaces importantes](Enlaces-importantes)
-* [Licencia](Licencia)  
+* [Currículum](## Currículum)
+* [Descripción técnica](## Descripción-técnica)
+* [Enlaces importantes](## Enlaces-importantes)
+* [Licencia](## Licencia)  
 
 ## Currículum
 
