@@ -12,4 +12,13 @@ Por hacer:
 * [Currículum](Currículum)
 * [Descripción técnica](Descripción-técnica)
 * [Enlaces importantes](Enlaces-importantes)
-* [Licencia](Licencia)
+* [Licencia](Licencia)  
+
+## Currículum
+
+## Descripción técnica
+
+## Enlaces importantes
+
+## Licencia
+![](https://raw.githubusercontent.com/sergioaladid/2020-2021-LTAW-Practicas/main/P0/wiki/licencia.png)
