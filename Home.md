@@ -10,7 +10,18 @@ Por hacer:
 # Wiki de Sergio Aladid para la asignatura de LTAW
 Bienvenido a la wiki que recoge toda la información sobre las prácticas de esta asignatura.  
 
+Seguimiento de las prácticas:
+|      | Entregada | Nota |
+|------|-----------|------|
+|  P1  |   No      |   -- |
+|  P2  |   No      |   -- |
+|  P3  |   No      |   -- |
+|  P4  |   No      |   -- |
+|  P5  |   No      |   -- |
+
 ![](https://raw.githubusercontent.com/sergioaladid/2020-2021-LTAW-Practicas/main/P0/wiki/hack.gif)
+
+
 ## Índice
 * [Currículum](#Currículum)
 * [Descripción técnica](#Descripción-técnica)
