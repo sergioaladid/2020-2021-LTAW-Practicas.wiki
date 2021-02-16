@@ -33,7 +33,7 @@ Bienvenido a la wiki que recoge toda la información sobre las prácticas de est
   * HTML
 * Idiomas:
   * Castellano nativo
-  * Título TOEIC en Iglés
+  * Título TOEIC en Inglés
   
 ## Descripción técnica
 ### Hardware
