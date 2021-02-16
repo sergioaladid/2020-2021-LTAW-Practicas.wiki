@@ -8,7 +8,9 @@ Por hacer:
 * Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
 
 # Wiki de Sergio Aladid para la asignatura de LTAW
+Bienvenido a la wiki que recoge toda la información sobre las prácticas de esta asignatura.  
 
+![](https://raw.githubusercontent.com/sergioaladid/2020-2021-LTAW-Practicas/main/P0/wiki/hack.gif)
 ## Índice
 * [Currículum](#Currículum)
 * [Descripción técnica](#Descripción-técnica)
