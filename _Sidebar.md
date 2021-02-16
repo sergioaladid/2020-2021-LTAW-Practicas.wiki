@@ -1,4 +1,4 @@
-[Página principal](Documentación)
+[Página principal](Home)
 
 ## Documentación de cada Práctica.
 
