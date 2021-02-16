@@ -27,6 +27,10 @@ Por hacer:
 * **Fuente de alimentación:** *Thermaltake TR2 S 600W 80 Plus*
 * **Ventilación:** *Cooler Master MasterLiquid ML 120L RGB*
 ### Software
+* *Windows 10 Home*
+* *Visual Studio Code*
+* *Google Chrome*
+* *Editor de imágenes GIMP 2.10*
 
 ## Enlaces importantes
 
