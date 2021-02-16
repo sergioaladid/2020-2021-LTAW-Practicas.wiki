@@ -8,6 +8,7 @@ Por hacer:
 * Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
 
 # Wiki de Sergio Aladid para la asignatura de LTAW
+
 ## Índice
 * [Currículum](#Currículum)
 * [Descripción técnica](#Descripción-técnica)
@@ -17,6 +18,15 @@ Por hacer:
 ## Currículum
 
 ## Descripción técnica
+### Hardware
+* **Placa base:** *MSI Z390-A PRO*
+* **Gráfica:** *GTX 1660 OC 6GB GDDR5*
+* **Procesador:** *Intel Core i7-8700 3.20GHz*
+* **Memoria interna (RAM):** *DDR4 3000 PC4-24000 16GB 2x8GB CL15*
+* **Torre:** *AeroCool Cylon LED USB 3.0 con Ventana Blanca*
+* **Fuente de alimentación:** *Thermaltake TR2 S 600W 80 Plus*
+* **Ventilación:** *Cooler Master MasterLiquid ML 120L RGB*
+### Software
 
 ## Enlaces importantes
 
