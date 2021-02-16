@@ -1,5 +1,7 @@
 ## Documentación de cada Práctica.
 
-* Práctica 
-* Práctica 
-* Práctica 
+* Práctica 1
+* Práctica 2
+* Práctica 3
+* Práctica 4
+* Práctica 5
