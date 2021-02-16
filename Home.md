@@ -18,7 +18,23 @@ Bienvenido a la wiki que recoge toda la información sobre las prácticas de est
 * [Licencia](#Licencia)  
 
 ## Currículum
+### Datos personales
+* Nombre: Sergio Aladid de Andrés
+* Fecha de nacimiento: 25/03/1995
 
+### Estudios y competencias
+* Bachillerato rama tecnológica
+* Actualmente cursando Ingeniería en Sistemas Audiovisuales y Multimedia
+* Lenguajes de programación:
+  * Ada95
+  * Python
+  * JavaScript
+  * CSS
+  * HTML
+* Idiomas:
+  * Castellano nativo
+  * Título TOEIC en Iglés
+  
 ## Descripción técnica
 ### Hardware
 * **Placa base:** *MSI Z390-A PRO*
