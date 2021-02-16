@@ -1,3 +1,5 @@
+[Página principal](Documentación)
+
 ## Documentación de cada Práctica.
 
 * Práctica 1
