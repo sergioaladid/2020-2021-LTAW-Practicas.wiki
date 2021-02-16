@@ -33,6 +33,8 @@ Por hacer:
 * *Editor de imágenes GIMP 2.10*
 
 ## Enlaces importantes
+* [Repositorio de Github](https://github.com/sergioaladid/2020-2021-LTAW-Practicas)
+* [Página principal de Visual Studio Code](https://code.visualstudio.com/)
 
 ## Licencia
 ![](https://raw.githubusercontent.com/sergioaladid/2020-2021-LTAW-Practicas/main/P0/wiki/licencia.png)
